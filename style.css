@@ -1,0 +1,94 @@
+body {
+    font-family: "Segoe UI", Arial;
+    padding: 20px;
+
+    
+    background: #0f172a; 
+    color: #f8fafc; /* Light text for readability */
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+
+.cards div {
+    background: #1e293b; /* Darker slate gray */
+    padding: 20px;
+    flex: 1;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5); /* Heavier shadow for dark mode */
+    border: 1px solid #334155; /* Subtle border to define the card */
+}
+
+
+#income { color: #4ade80; } 
+#expense { color: #fb7185; }
+#balance { color: #60a5fa; }
+
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    color: #f8fafc;
+}
+
+th {
+    background: #334155;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background: #0f172a;
+}
+
+td {
+    border-bottom: 1px solid #334155;
+}
+
+/* Chart Container */
+
+.main-charts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+
+.chart-box {
+    flex: 1;
+    min-width: 320px; 
+    background: #1e293b; /* Dark Slate Blue */
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.chart-box h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px; 
+    width: 100%;
+}
+
+select, input {
+    background: #1e293b;
+    color: white;
+    border: 1px solid #475569;
+}
